@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>지니영어교습소 2027년 1월 학사 일정</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+    min-height: 100vh;
+    background-color: #eef2f7;
+    background-image:
+        linear-gradient(rgba(30, 64, 175, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(30, 64, 175, 0.035) 1px, transparent 1px),
+        linear-gradient(180deg, #f8fafc 0%, #eef2f7 100%);
+    background-size: 32px 32px, 32px 32px, 100% 100%;
+}
+
+.summer-banner {
+    background: #f1f5f9;
+}
+
+.summer-title {
+    color: #172554;
+}
+
+.hopeful-hero {
+    padding: 2.25rem 1rem;
+    border: 1px solid #cbd5e1;
+    border-left: 6px solid #1e3a8a;
+    border-radius: 0.75rem;
+    background: #ffffff;
+    box-shadow: 0 8px 22px rgba(15, 23, 42, 0.08);
+}
+
+.academy-header {
+    background: linear-gradient(110deg, #60a5fa 0%, #38bdf8 55%, #2dd4bf 100%);
+}
+
+.detail-icon {
+    display: inline-flex;
+    width: 1.9rem;
+    height: 1.9rem;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    border-radius: 9999px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.detail-icon-blue {
+    color: #1d4ed8;
+    background: #dbeafe;
+    border: 1px solid #93c5fd;
+}
+
+.detail-icon-green {
+    color: #0f766e;
+    background: #ccfbf1;
+    border: 1px solid #5eead4;
+}
+
+.detail-icon svg {
+    width: 1.05rem;
+    height: 1.05rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+main > section {
+    position: relative;
+}
+
+main > section:not(:first-child) > div,
+main > section:nth-child(2) {
+    box-shadow: 0 8px 22px rgba(15, 23, 42, 0.07);
+}
+
+.chart-container {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    height: 250px;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 0.35rem;
+}
+
+.weekday-cell {
+    text-align: center;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #334155;
+}
+
+.day-cell {
+    min-height: 74px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.5rem;
+    font-size: 0.9rem;
+    border: 1px solid #dbeafe;
+    background: white;
+}
+
+.text-emerald-600, .text-emerald-700, .text-emerald-800 {
+    color: #0f766e !important;
+}
+
+.bg-emerald-50 {
+    background-color: #f0fdfa !important;
+}
+
+.bg-emerald-100 {
+    background-color: #ccfbf1 !important;
+}
+
+.bg-emerald-500 {
+    background-color: #2dd4bf !important;
+}
+
+.border-emerald-100, .border-emerald-200, .border-emerald-300 {
+    border-color: #5eead4 !important;
+}
+
+.empty-cell { min-height: 74px; }
+
+@media (max-width: 640px) {
+    .day-cell, .empty-cell { min-height: 58px; }
+}
+ .fee-table { table-layout: fixed; border-collapse: collapse; } .fee-table th,.fee-table td { padding: 10px 4px; border-bottom: 1px solid #dbeafe; overflow-wrap: anywhere; } .fee-table tr:last-child td,.fee-table tbody tr:last-child th { border-bottom: 0; } main,section,section > div { min-width:0; } @media(max-width:640px){ main {padding-left:12px!important;padding-right:12px!important;} main section .p-6 {padding:12px!important;} main section .p-5 {padding:14px!important;} .calendar-grid {gap:3px;} .day-cell {min-width:0;text-align:center;} .fee-table {font-size:13px;} } .day-cell.bg-blue-600 {background:#2563eb;color:white;} .day-cell.bg-rose-100 {background:#ffe4e6;} </style>
+</head>
+
+<body class="text-slate-900">
+
+<header class="academy-header shadow-md sticky top-0 z-50 border-b border-sky-300">
+    <div class="max-w-4xl mx-auto px-4 py-4 flex justify-between items-center">
+        <div>
+            <h1 class="text-xl md:text-2xl font-bold text-blue-950">지니영어교습소</h1>
+            <p class="text-sm text-blue-950">2027년 1월 학사 일정 안내</p>
+        </div>
+        <p class="hidden md:block font-medium text-blue-950">"성실이 실력이 되는 배움터"</p>
+    </div>
+</header>
+
+<div class="summer-banner border-b border-slate-300">
+    <div class="max-w-4xl mx-auto px-4 py-3 flex gap-3">
+        <span class="detail-icon detail-icon-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19.5V5.8A2.8 2.8 0 0 1 6.8 3H20v16H6.8A2.8 2.8 0 0 0 4 21.8"/><path d="M8 7h8M8 11h6"/></svg></span>
+        <div>
+            <p class="font-bold text-blue-700">1월 학사 일정 안내</p>
+            <p class="text-sm text-slate-700">1월 1일(금)은 신정 휴일입니다. 1월 4일(월)부터 정규 수업이 진행됩니다.</p>
+        </div>
+    </div>
+</div>
+
+<main class="max-w-4xl mx-auto px-4 py-8 space-y-12">
+
+<section class="hopeful-hero text-center space-y-3">
+    <h2 class="summer-title text-2xl md:text-3xl font-bold">1월 수업 스케줄 확인하기</h2>
+    <p class="text-slate-700">학생의 수업 요일을 선택하시면 1월 등원 일정과 주차별 수업 횟수를 확인할 수 있습니다.</p>
+</section>
+
+<section class="bg-white rounded-2xl shadow-lg border border-blue-200 overflow-hidden">
+    <div class="p-4 bg-gradient-to-r from-slate-50 to-blue-50 border-b border-slate-200">
+        <p class="text-sm font-bold text-blue-700 mb-3">클래스 선택 (Select Class)</p>
+        <div class="flex flex-wrap gap-2" id="classSelector"></div>
+    </div>
+
+    <div class="p-6 grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="space-y-4">
+            <div class="flex justify-between items-end">
+                <h3 class="text-lg font-bold flex items-center gap-2"><span class="detail-icon detail-icon-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg></span>1월 캘린더</h3>
+                <span id="totalClassesBadge" class="px-3 py-1 bg-blue-100 text-blue-700 text-xs font-bold rounded-full"></span>
+            </div>
+
+            <div class="calendar-grid mb-2">
+                <div class="weekday-cell text-red-600">일</div>
+                <div class="weekday-cell">월</div>
+                <div class="weekday-cell">화</div>
+                <div class="weekday-cell">수</div>
+                <div class="weekday-cell">목</div>
+                <div class="weekday-cell">금</div>
+                <div class="weekday-cell text-blue-700">토</div>
+            </div>
+
+            <div id="calendarGrid" class="calendar-grid"></div>
+
+            <div class="flex flex-wrap gap-4 text-xs justify-center mt-2">
+                <div class="flex items-center gap-1">
+                    <div class="w-3 h-3 bg-blue-600 rounded-full"></div>
+                    <span>정규 수업일</span>
+                </div>
+                <div class="flex items-center gap-1">
+                    <div class="w-3 h-3 bg-rose-400 rounded-full"></div>
+                    <span>휴일</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="flex flex-col justify-between">
+            <div class="space-y-2 mb-4">
+                <h3 class="text-lg font-bold flex items-center gap-2"><span class="detail-icon detail-icon-green" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V10h4v10M10 20V4h4v16M16 20v-7h4v7M3 20h18"/></svg></span>주간 수업 분포</h3>
+                <p class="text-sm text-slate-700">선택한 반의 주차별 정규 수업 횟수입니다.</p>
+            </div>
+
+            <div class="chart-container bg-slate-50 rounded-xl p-2 border border-slate-200">
+                <canvas id="weeklyChart"></canvas>
+            </div>
+
+            <div id="scheduleSummary" class="mt-4 p-3 bg-blue-50 rounded-lg text-sm text-blue-800 border-l-4 border-blue-600"></div>
+        </div>
+    </div>
+</section>
+
+<section class="space-y-4">
+    <h2 class="text-xl font-bold flex items-center gap-2"><span class="detail-icon detail-icon-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></svg></span>공지 사항</h2>
+
+    <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-5 space-y-6">
+
+        <div>
+            <h3 class="font-bold text-blue-700 mb-2">1. 2026년 겨울 방학 안내</h3>
+            <div class="rounded-lg border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed">
+                <p><span class="font-bold text-blue-800">12월 30·31일(수·목)</span> 새 학년 준비를 위한 쉼을 갖고자 합니다. 일정에 참고 부탁드립니다.</p>
+            </div>
+        </div>
+
+        <div>
+            <h3 class="font-bold text-blue-700 mb-2">2. 수업료 변경 안내</h3>
+            <div class="rounded-lg border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed">
+                <p class="mb-3"><span class="font-bold text-blue-800">대상:</span> 현 초등 6학년 (2027년 중1 입학생 대상)</p>
+                <p class="mb-3 font-medium text-blue-800">2027년 1월 수업료부터 적용합니다.</p>
+                <div class="rounded-lg border border-blue-200 bg-white">
+                    <table class="fee-table w-full text-center text-sm">
+                        <thead class="bg-blue-100 text-blue-900"><tr><th>구분</th><th>기존</th><th>변경</th></tr></thead>
+                        <tbody><tr><th>수업 시간</th><td>80분</td><td class="font-bold text-emerald-700">100분</td></tr><tr><th>수업료</th><td>18만원</td><td class="font-bold text-emerald-700">25만원</td></tr></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <h3 class="font-bold text-emerald-700 mb-2">3. 2026년 하반기 NELT Test 안내</h3>
+            <div class="rounded-lg border border-emerald-200 bg-emerald-50 p-4 text-sm leading-relaxed">
+                <p>2027년 1월 중 2026년 하반기 NELT 테스트를 칩니다.</p>
+            </div>
+        </div>
+
+        <div>
+            <h3 class="font-bold text-blue-700 mb-2">6. 2026년 우수학생</h3>
+            <div class="rounded-lg border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed">
+                <p class="font-bold">양OO(초6), 서OO(초6), 이OO(초5), 강OO(초4)</p>
+            </div>
+        </div>
+
+        <div>
+            <h3 class="font-bold text-emerald-700 mb-2">7. 방학: 문해력을 키울 시간</h3>
+            <div class="rounded-lg border border-emerald-200 bg-emerald-50 p-4 text-sm leading-relaxed space-y-3">
+                <p>1, 2월 겨울방학 동안 <strong>“국어 비문학 독해” 교재를 1권 풀이한 학생들에게 상품을 드립니다.</strong></p>
+                <p><strong>교재 선정:</strong> 자신의 학년보다 낮은 단계여도 됩니다.</p>
+                <p><strong>교재 풀이:</strong> 풀이 후 채점까지 합니다. 정답만 있으면 대상에서 제외됩니다.</p>
+                <p>다음과 같은 학습 흔적이 있어야 합니다.</p>
+                <ul class="list-disc pl-5 space-y-2"><li>내용 일치 문제는 본문에서 근거 문장에 밑줄 치기</li><li>내용과 일치하지 않은 단어는 내용에 맞게 고치기</li><li>어려운 단어는 네이버 국어 사전에서 뜻을 찾아 쓰기</li></ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="space-y-4">
+    <h2 class="text-xl font-bold flex items-center gap-2"><span class="detail-icon detail-icon-green" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11a3 3 0 0 1 3 3v15a3 3 0 0 0-3-3H4z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H14v18a3 3 0 0 1 3-3h3z"/></svg></span>학사 운영 안내</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="bg-white p-5 rounded-lg border border-blue-200 shadow-sm">
+            <h4 class="font-bold text-blue-700 mb-2 flex items-center gap-2"><span class="detail-icon detail-icon-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 5h6M9 3h6v4H9z"/><path d="M7 5H5v16h14V5h-2"/><path d="M8 12h8M8 16h5"/></svg></span>월간 평가서</h4>
+            <p class="text-sm">매달 2번째 수업 시간에 개별 평가서를 발송합니다.</p>
+        </div>
+
+        <div class="bg-white p-5 rounded-lg border border-emerald-200 shadow-sm">
+            <h4 class="font-bold text-emerald-700 mb-2 flex items-center gap-2"><span class="detail-icon detail-icon-green" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 8h8M8 12h5M8 16l2 2 4-4"/></svg></span>수강료 납부</h4>
+            <p class="text-sm">
+                기간: 12월 25일 ~ 1월 3일<br>
+                방법: 입금, 카카오톡 카드 결제
+            </p>
+        </div>
+
+        <div class="bg-slate-50 rounded-lg p-5 text-sm text-slate-700 border border-slate-200 md:col-span-2">
+            <h4 class="font-bold mb-2 text-blue-800 flex items-center gap-2"><span class="detail-icon detail-icon-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.4 8 8 9 4.6-1 8-4 8-9V6z"/><path d="m8.5 12 2.2 2.2 4.8-5"/></svg></span>보강 및 차감 규정</h4>
+            <ul class="list-disc list-inside space-y-1 ml-1">
+                <li><span class="font-semibold text-emerald-600">보강 및 차감 가능:</span> 입원, 전염성 질환, 학교 공식 행사</li>
+                <li><span class="font-semibold text-rose-500">보강, 차감, 이월 불가:</span> 개인 사유(여행, 단순 결석), 수업 지각</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<footer class="border-t border-slate-300 pt-8 pb-12 text-center">
+    <h2 class="text-xl font-bold text-blue-700 mb-2">지니영어교습소</h2>
+    <p class="text-slate-600 text-sm mb-4">상담 문의: 010-6834-1023</p>
+</footer>
+
+</main>
+
+<script>
+const classTypes = [
+    {
+        id: 'mwf',
+        name: '월·수·금',
+        dates: [4, 6, 8, 11, 13, 15, 18, 20, 22, 25, 27, 29]
+    },
+    {
+        id: 'mtt',
+        name: '월·화·목',
+        dates: [4, 5, 7, 11, 12, 14, 18, 19, 21, 25, 26, 28]
+    },
+    {
+        id: 'twt',
+        name: '화·수·목',
+        dates: [5, 6, 7, 12, 13, 14, 19, 20, 21, 26, 27, 28]
+    },
+    {
+        id: 'ttf',
+        name: '화·목·금',
+        dates: [5, 7, 8, 12, 14, 15, 19, 21, 22, 26, 28, 29]
+    }
+];
+
+const holidays = [1];
+const makeupDays = [];
+const vacationDays = [];
+
+const firstDayOffset = 5;
+const daysInMonth = 31;
+
+let selectedClassId = 'mwf';
+let chartInstance = null;
+
+const classSelector = document.getElementById('classSelector');
+const calendarGrid = document.getElementById('calendarGrid');
+const totalClassesBadge = document.getElementById('totalClassesBadge');
+const scheduleSummary = document.getElementById('scheduleSummary');
+const ctx = document.getElementById('weeklyChart').getContext('2d');
+
+function init() {
+    renderClassSelector();
+    updateDashboard();
+}
+
+function renderClassSelector() {
+    classSelector.innerHTML = '';
+
+    classTypes.forEach(type => {
+        const btn = document.createElement('button');
+
+        btn.className = `px-4 py-2 rounded-lg text-sm font-bold transition-all border ${
+            selectedClassId === type.id
+            ? 'bg-blue-600 text-white border-blue-600 shadow-md'
+            : 'bg-white text-slate-800 border-blue-200 hover:bg-blue-50'
+        }`;
+
+        btn.innerText = type.name;
+
+        btn.onclick = () => {
+            selectedClassId = type.id;
+            renderClassSelector();
+            updateDashboard();
+        };
+
+        classSelector.appendChild(btn);
+    });
+}
+
+function updateDashboard() {
+    const currentClass = classTypes.find(c => c.id === selectedClassId);
+
+    totalClassesBadge.innerText = `총 ${currentClass.dates.length}회 정규 수업`;
+
+    scheduleSummary.innerHTML = `
+        <p><strong>${currentClass.name} 반</strong>은 1월 한 달간 총 
+        <strong>${currentClass.dates.length}회</strong> 정규 수업합니다.</p>
+        <p class="mt-1 text-xs">※ 1월 1일(금)은 신정 휴일로 정규 수업 횟수에 포함되지 않습니다.</p>
+    `;
+
+    renderCalendar(currentClass);
+    renderChart(currentClass);
+}
+
+function renderCalendar(currentClass) {
+    calendarGrid.innerHTML = '';
+
+    for (let i = 0; i < firstDayOffset; i++) {
+        const empty = document.createElement('div');
+        empty.className = 'empty-cell';
+        calendarGrid.appendChild(empty);
+    }
+
+    for (let day = 1; day <= daysInMonth; day++) {
+        const cell = document.createElement('div');
+        cell.className = 'day-cell';
+
+        const isClassDay = currentClass.dates.includes(day);
+        const isHoliday = holidays.includes(day);
+        const isMakeupDay = makeupDays.includes(day);
+        const isVacationDay = vacationDays.includes(day);
+        const dayOfWeek = (firstDayOffset + day - 1) % 7;
+
+        const dateNum = document.createElement('span');
+        dateNum.innerText = day;
+        dateNum.className = 'font-bold';
+
+        if (isVacationDay) {
+            cell.classList.add('bg-purple-100', 'border-purple-300');
+            dateNum.classList.add('text-purple-700');
+
+            const label = document.createElement('span');
+            label.innerText = '방학 휴강';
+            label.className = 'text-[10px] text-purple-700 font-bold mt-1';
+            cell.appendChild(dateNum);
+            cell.appendChild(label);
+        } else if (isHoliday) {
+            cell.classList.add('bg-rose-100', 'border-rose-300');
+            dateNum.classList.add('text-rose-700');
+
+            const label = document.createElement('span');
+            label.innerText = '신정 휴일';
+            label.className = 'text-[10px] text-rose-700 font-bold mt-1';
+            cell.appendChild(dateNum);
+            cell.appendChild(label);
+        } else if (isMakeupDay) {
+            cell.classList.add('bg-emerald-100', 'border-emerald-300');
+            dateNum.classList.add('text-emerald-700');
+
+            const label = document.createElement('span');
+            label.innerText = '중등 보강';
+            label.className = 'text-[10px] text-emerald-700 font-bold mt-1';
+            cell.appendChild(dateNum);
+            cell.appendChild(label);
+        } else if (isClassDay) {
+            cell.classList.add('bg-blue-600', 'border-blue-700', 'text-white');
+            cell.appendChild(dateNum);
+        } else {
+            if (dayOfWeek === 0) dateNum.classList.add('text-red-600');
+            else if (dayOfWeek === 6) dateNum.classList.add('text-blue-700');
+            else dateNum.classList.add('text-slate-800');
+
+            cell.appendChild(dateNum);
+        }
+
+        calendarGrid.appendChild(cell);
+    }
+}
+
+function renderChart(currentClass) {
+    let weekCounts = Array(Math.ceil((firstDayOffset + daysInMonth) / 7)).fill(0);
+
+    currentClass.dates.forEach(date => {
+        const weekIndex = Math.floor((firstDayOffset + date - 1) / 7);
+        weekCounts[weekIndex]++;
+    });
+
+    const data = {
+        labels: weekCounts.map((_, i) => `${i+1}주차`),
+        datasets: [{
+            label: '수업 횟수',
+            data: weekCounts,
+            backgroundColor: weekCounts.map((_, i) => i % 2 ? "rgba(45, 212, 191, 0.85)" : "rgba(37, 99, 235, 0.85)"),
+            borderColor: 'rgb(30, 64, 175)',
+            borderWidth: 1,
+            borderRadius: 5
+        }]
+    };
+
+    const config = {
+        type: 'bar',
+        data: data,
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+                legend: { display: false }
+            },
+            scales: {
+                y: {
+                    beginAtZero: true,
+                    max: 3,
+                    ticks: { stepSize: 1 }
+                },
+                x: {
+                    grid: { display: false }
+                }
+            }
+        }
+    };
+
+    if (chartInstance) chartInstance.destroy();
+    chartInstance = new Chart(ctx, config);
+}
+
+init();
+</script>
+
+</body>
+</html>
